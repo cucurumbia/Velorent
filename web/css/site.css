@@ -1,0 +1,485 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap');
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    padding-top: 70px;
+    font-family: 'Nunito', sans-serif;
+    color: #252525;
+    background-color: #f5f6f3;
+}
+
+/* Верхнее меню */
+.navbar {
+    background-color: #24352e !important;
+    padding: 15px 30px;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link {
+    color: #ffffff !important;
+    margin-left: 15px;
+}
+
+.navbar .nav-link:hover {
+    color: #b7d2bd !important;
+}
+
+/* Главный экран */
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+    background: linear-gradient(120deg, #263d32, #66836b);
+}
+
+.hero h1 {
+    max-width: 800px;
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    padding: 13px 30px;
+    border-radius: 5px;
+    background-color: #d6a84b;
+    color: #202020;
+    border: none;
+    font-weight: bold;
+}
+
+/* Общие заголовки */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin: 55px 0 35px;
+}
+
+/* Преимущества */
+.advantages {
+    padding: 30px 0;
+}
+
+.advantage-card {
+    height: 100%;
+    padding: 30px 20px;
+    text-align: center;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+.advantage-card h3 {
+    font-size: 21px;
+    margin-bottom: 15px;
+    color: #304d3b;
+}
+
+.advantage-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Маршруты */
+.routes {
+    padding: 30px 0 60px;
+}
+
+.route-card {
+    height: 100%;
+    overflow: hidden;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+}
+
+.route-image {
+    height: 190px;
+    background: linear-gradient(135deg, #718b70, #c0c9a7);
+}
+
+.route-card h3 {
+    padding: 20px 20px 5px;
+    font-size: 21px;
+    color: #304d3b;
+}
+
+.route-card p {
+    padding: 0 20px 20px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* Призыв к действию */
+.call-to-action {
+    padding: 55px 20px;
+    text-align: center;
+    color: white;
+    background-color: #304d3b;
+}
+
+.call-to-action h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.call-to-action p {
+    margin-bottom: 25px;
+}
+
+.call-to-action .btn {
+    padding: 12px 28px;
+    background-color: #d6a84b;
+    color: #202020;
+    border: none;
+}
+
+/* Подвал */
+.site-footer {
+    padding: 25px 15px;
+    text-align: center;
+    color: #ddd;
+    background-color: #1d2923;
+}
+
+/* Адаптация для телефона */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+
+    .navbar {
+        padding: 10px 15px;
+    }
+}
+
+.hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("../images/hero.jpg") center/cover no-repeat;
+}
+
+.route-image {
+    height: 190px;
+    background-size: cover;
+    background-position: center;
+}
+
+.routes .row > div:nth-child(1) .route-image {
+    background-image: url("../images/route1.jpg");
+}
+
+.routes .row > div:nth-child(2) .route-image {
+    background-image: url("../images/route2.jpg");
+}
+
+.routes .row > div:nth-child(3) .route-image {
+    background-image: url("../images/route3.jpg");
+}
+
+
+/* Одинаковое оформление карточек велосипедов */
+.route-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Одинаковая высота фотографий */
+.route-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Содержимое карточки */
+.route-card .p-3 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Одинаковое оформление карточек велосипедов */
+.route-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Одинаковая высота фотографий */
+.route-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Содержимое карточки */
+.route-card .p-3 {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Названия велосипедов */
+.route-card h3 {
+    min-height: 34px;
+    margin-bottom: 15px;
+}
+
+/* Одинаковое пространство для описания */
+.route-card .p-3 > p:first-of-type {
+    min-height: 48px;
+}
+
+/* Кнопки на одной линии */
+.route-card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+
+/* ===== ОБЩЕЕ ОФОРМЛЕНИЕ КАРТОЧЕК ===== */
+
+.advantage-card,
+.route-card {
+    background-color: #ffffff !important;
+    border: 1px solid #e8ebe6;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(35, 55, 42, 0.13) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.advantage-card:hover,
+.route-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(35, 55, 42, 0.18) !important;
+}
+
+/* Чтобы содержимое карточек не прилипало к краям */
+.advantage-card {
+    padding: 28px 22px;
+}
+
+.route-card {
+    padding-bottom: 5px;
+}
+
+
+/* ===== ГЛАВНАЯ СТРАНИЦА ===== */
+
+/* Преимущества */
+.advantages .row {
+    align-items: stretch;
+}
+
+.advantages .col-md-4 {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.advantages .advantage-card {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.advantages .advantage-card h3,
+.advantages .advantage-card p {
+    text-align: center;
+    width: 100%;
+}
+
+/* Маршруты */
+.routes .row {
+    align-items: stretch;
+}
+
+.routes .col-md-4 {
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.routes .route-card {
+    width: 100%;
+    text-align: center;
+}
+
+.routes .route-card h3,
+.routes .route-card p {
+    text-align: center;
+}
+
+/* Заголовки секций */
+.advantages .section-title,
+.routes .section-title {
+    text-align: center;
+    width: 100%;
+}
+
+/* ===== ЦЕНТРИРОВАНИЕ ГЛАВНОГО ЭКРАНА ===== */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center !important;
+}
+
+.hero h1,
+.hero p {
+    width: 100%;
+    max-width: 800px;
+    text-align: center !important;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero h1 {
+    line-height: 1.2;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+.hero .btn {
+    display: inline-block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== СТРАНИЦА КОНТАКТОВ ===== */
+
+.contact-form-block {
+    padding: 15px 20px;
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    transform: none !important;
+}
+
+.contact-form-block h3,
+.contact-info h3 {
+    color: #304d3b;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contact-form-block .form-control {
+    border: 1px solid #dfe4dd;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.contact-form-block .form-control:focus {
+    border-color: #66836b;
+    box-shadow: 0 0 0 3px rgba(102, 131, 107, 0.12);
+}
+
+.contact-info {
+    padding: 25px;
+    background: #edf1eb;
+    border-radius: 12px;
+}
+
+.contact-item {
+    padding: 15px 0;
+    border-bottom: 1px solid #d9e0d6;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+}
+
+.contact-item span {
+    display: block;
+    color: #758076;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.contact-item p {
+    margin: 0;
+    color: #304d3b;
+    font-weight: 600;
+}
+
+@keyframes pulseThreeSteps {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 101, 52, 0.6);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 12px rgba(22, 101, 52, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(22, 101, 52, 0);
+    }
+}
+
+.pulse-button {
+    animation: pulseThreeSteps 2s infinite;
+}
+
+.help-block {
+    color: red;
+}
